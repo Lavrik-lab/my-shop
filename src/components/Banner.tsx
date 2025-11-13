@@ -3,7 +3,8 @@ import './banner.css'
 
 export default function Banner() {
   return (
-    // Слайдер на всю высоту окна, без изменения размеров при перелистывании
+    
+    
     <div className="banner-full">
       <Carousel interval={4000} indicators controls fade>
       <Carousel.Item>
